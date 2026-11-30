@@ -1,9 +1,39 @@
 {
-  "updated": "2026-11-29T08:06:26.847Z",
-  "checkedAt": "2026-11-29T08:06:26.847Z",
+  "updated": "2026-11-30T17:43:54.215Z",
+  "checkedAt": "2026-11-30T17:43:54.215Z",
   "source": "https://www.meduzot.co.il/list",
   "count": 80,
   "reports": [
+    {
+      "id": "26096",
+      "location": "בת ים וראשון לציון",
+      "lat": 32.015,
+      "lon": 34.743,
+      "date": "2026-11-30T10:00+02:00",
+      "dateText": "30.11.2026",
+      "time": "10:00",
+      "activity": "שחיה",
+      "distance": "0-200",
+      "quantity": null,
+      "species": null,
+      "diameter": null,
+      "url": "https://www.meduzot.co.il/observation/26096"
+    },
+    {
+      "id": "26095",
+      "location": "נווה ים, הבונים ודור-נחשולים",
+      "lat": null,
+      "lon": null,
+      "date": "2026-11-30T07:30+02:00",
+      "dateText": "30.11.2026",
+      "time": "07:30",
+      "activity": "שחיה",
+      "distance": "0-200",
+      "quantity": "2",
+      "species": "סיפונופורים",
+      "diameter": "1-5",
+      "url": "https://www.meduzot.co.il/observation/26095"
+    },
     {
       "id": "26094",
       "location": "תל אביב מרכז - גורדון, בוגרשוב, פרישמן, צ'ארלס קלור",
@@ -1173,36 +1203,6 @@
       "species": "אין מדוזות",
       "diameter": null,
       "url": "https://www.meduzot.co.il/observation/26008"
-    },
-    {
-      "id": "26007",
-      "location": "נווה ים, הבונים ודור-נחשולים",
-      "lat": null,
-      "lon": null,
-      "date": "2026-10-23T07:30+03:00",
-      "dateText": "23.10.2026",
-      "time": "07:30",
-      "activity": "שחיה",
-      "distance": "0-200",
-      "quantity": null,
-      "species": null,
-      "diameter": null,
-      "url": "https://www.meduzot.co.il/observation/26007"
-    },
-    {
-      "id": "26006",
-      "location": "פלמחים",
-      "lat": 31.93,
-      "lon": 34.697,
-      "date": "2026-10-20T05:33+03:00",
-      "dateText": "20.10.2026",
-      "time": "05:33",
-      "activity": "שחיה",
-      "distance": "0-200",
-      "quantity": "500",
-      "species": "מסרקנית זהרורית",
-      "diameter": "1-5",
-      "url": "https://www.meduzot.co.il/observation/26006"
     }
   ]
 }
