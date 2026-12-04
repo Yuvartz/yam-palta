@@ -1,9 +1,39 @@
 {
-  "updated": "2026-11-30T17:43:54.215Z",
-  "checkedAt": "2026-11-30T17:43:54.215Z",
+  "updated": "2026-12-04T06:54:13.308Z",
+  "checkedAt": "2026-12-04T06:54:13.308Z",
   "source": "https://www.meduzot.co.il/list",
   "count": 80,
   "reports": [
+    {
+      "id": "26098",
+      "location": "נווה ים, הבונים ודור-נחשולים",
+      "lat": null,
+      "lon": null,
+      "date": "2026-12-03T17:50+02:00",
+      "dateText": "03.12.2026",
+      "time": "17:50",
+      "activity": "הליכה על החוף",
+      "distance": "0-200",
+      "quantity": null,
+      "species": null,
+      "diameter": null,
+      "url": "https://www.meduzot.co.il/observation/26098"
+    },
+    {
+      "id": "26097",
+      "location": "מעגן מיכאל וג'אסר א זרקא",
+      "lat": null,
+      "lon": null,
+      "date": "2026-12-03T17:50+02:00",
+      "dateText": "03.12.2026",
+      "time": "17:50",
+      "activity": "הליכה על החוף",
+      "distance": "0-200",
+      "quantity": null,
+      "species": null,
+      "diameter": null,
+      "url": "https://www.meduzot.co.il/observation/26097"
+    },
     {
       "id": "26096",
       "location": "בת ים וראשון לציון",
@@ -1173,36 +1203,6 @@
       "species": null,
       "diameter": null,
       "url": "https://www.meduzot.co.il/observation/26011"
-    },
-    {
-      "id": "26010",
-      "location": "חיפה דרום - חוף זמיר, דדו והסטודנטים",
-      "lat": 32.83,
-      "lon": 34.98,
-      "date": "2026-10-23T11:15+03:00",
-      "dateText": "23.10.2026",
-      "time": "11:15",
-      "activity": "שחיה",
-      "distance": "0-200",
-      "quantity": null,
-      "species": null,
-      "diameter": null,
-      "url": "https://www.meduzot.co.il/observation/26010"
-    },
-    {
-      "id": "26008",
-      "location": "קריית חיים",
-      "lat": null,
-      "lon": null,
-      "date": "2026-10-23T13:18+03:00",
-      "dateText": "23.10.2026",
-      "time": "13:18",
-      "activity": "שחיה",
-      "distance": "0-200",
-      "quantity": null,
-      "species": "אין מדוזות",
-      "diameter": null,
-      "url": "https://www.meduzot.co.il/observation/26008"
     }
   ]
 }
