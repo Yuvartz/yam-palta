@@ -1,9 +1,24 @@
 {
-  "updated": "2026-12-04T06:54:13.308Z",
-  "checkedAt": "2026-12-04T06:54:13.308Z",
+  "updated": "2026-12-07T01:35:24.111Z",
+  "checkedAt": "2026-12-07T01:35:24.111Z",
   "source": "https://www.meduzot.co.il/list",
   "count": 80,
   "reports": [
+    {
+      "id": "26099",
+      "location": "פלמחים",
+      "lat": 31.93,
+      "lon": 34.697,
+      "date": "2026-12-06T23:22+02:00",
+      "dateText": "06.12.2026",
+      "time": "23:22",
+      "activity": "שחיה",
+      "distance": "200- 1 ק\"מ",
+      "quantity": "1-5",
+      "species": "סאלפה",
+      "diameter": "11-30",
+      "url": "https://www.meduzot.co.il/observation/26099"
+    },
     {
       "id": "26098",
       "location": "נווה ים, הבונים ודור-נחשולים",
@@ -1188,21 +1203,6 @@
       "species": null,
       "diameter": null,
       "url": "https://www.meduzot.co.il/observation/26012"
-    },
-    {
-      "id": "26011",
-      "location": "קריית חיים",
-      "lat": null,
-      "lon": null,
-      "date": "2026-10-24T13:00+03:00",
-      "dateText": "24.10.2026",
-      "time": "13:00",
-      "activity": "רחצה",
-      "distance": "0-200",
-      "quantity": null,
-      "species": null,
-      "diameter": null,
-      "url": "https://www.meduzot.co.il/observation/26011"
     }
   ]
 }
