@@ -1,9 +1,39 @@
 {
-  "updated": "2026-12-07T01:35:24.111Z",
-  "checkedAt": "2026-12-07T01:35:24.111Z",
+  "updated": "2026-12-08T11:27:57.649Z",
+  "checkedAt": "2026-12-08T11:27:57.649Z",
   "source": "https://www.meduzot.co.il/list",
   "count": 80,
   "reports": [
+    {
+      "id": "26101",
+      "location": "פלמחים",
+      "lat": 31.93,
+      "lon": 34.697,
+      "date": "2026-12-05T06:57+02:00",
+      "dateText": "05.12.2026",
+      "time": "06:57",
+      "activity": "שחיה",
+      "distance": "0-200",
+      "quantity": "10",
+      "species": "מסרקנית זהרורית",
+      "diameter": "1-5",
+      "url": "https://www.meduzot.co.il/observation/26101"
+    },
+    {
+      "id": "26100",
+      "location": "פלמחים",
+      "lat": 31.93,
+      "lon": 34.697,
+      "date": "2026-12-06T08:56+02:00",
+      "dateText": "06.12.2026",
+      "time": "08:56",
+      "activity": "שחיה",
+      "distance": "0-200",
+      "quantity": "10",
+      "species": "מסרקנית זהרורית",
+      "diameter": "1-5",
+      "url": "https://www.meduzot.co.il/observation/26100"
+    },
     {
       "id": "26099",
       "location": "פלמחים",
@@ -1173,36 +1203,6 @@
       "species": null,
       "diameter": null,
       "url": "https://www.meduzot.co.il/observation/26015"
-    },
-    {
-      "id": "26014",
-      "location": "נווה ים, הבונים ודור-נחשולים",
-      "lat": null,
-      "lon": null,
-      "date": "2026-10-24T12:30+03:00",
-      "dateText": "24.10.2026",
-      "time": "12:30",
-      "activity": "שחיה",
-      "distance": "0-200",
-      "quantity": null,
-      "species": null,
-      "diameter": null,
-      "url": "https://www.meduzot.co.il/observation/26014"
-    },
-    {
-      "id": "26012",
-      "location": "קריית חיים",
-      "lat": null,
-      "lon": null,
-      "date": "2026-10-24T13:19+03:00",
-      "dateText": "24.10.2026",
-      "time": "13:19",
-      "activity": "שחיה",
-      "distance": "0-200",
-      "quantity": null,
-      "species": null,
-      "diameter": null,
-      "url": "https://www.meduzot.co.il/observation/26012"
     }
   ]
 }
