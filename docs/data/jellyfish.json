@@ -1,9 +1,24 @@
 {
-  "updated": "2026-12-09T22:54:39.768Z",
-  "checkedAt": "2026-12-09T22:54:39.768Z",
+  "updated": "2026-12-11T04:01:50.690Z",
+  "checkedAt": "2026-12-11T04:01:50.690Z",
   "source": "https://www.meduzot.co.il/list",
   "count": 80,
   "reports": [
+    {
+      "id": "26103",
+      "location": "פלמחים",
+      "lat": 31.93,
+      "lon": 34.697,
+      "date": "2026-12-10T07:21+02:00",
+      "dateText": "10.12.2026",
+      "time": "07:21",
+      "activity": "שחיה",
+      "distance": "0-200",
+      "quantity": "1",
+      "species": "חוטית נודדת",
+      "diameter": "11-30",
+      "url": "https://www.meduzot.co.il/observation/26103"
+    },
     {
       "id": "26102",
       "location": "אכזיב",
@@ -1188,21 +1203,6 @@
       "species": null,
       "diameter": null,
       "url": "https://www.meduzot.co.il/observation/26017"
-    },
-    {
-      "id": "26016",
-      "location": "אכזיב",
-      "lat": null,
-      "lon": null,
-      "date": "2026-10-25T19:29+02:00",
-      "dateText": "25.10.2026",
-      "time": "19:29",
-      "activity": "צלילת מכלים",
-      "distance": "1-10 ק\"מ",
-      "quantity": null,
-      "species": null,
-      "diameter": null,
-      "url": "https://www.meduzot.co.il/observation/26016"
     }
   ]
 }
