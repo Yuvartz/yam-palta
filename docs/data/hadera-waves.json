@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T13:23:53.911Z",
-  "checkedAt": "2026-12-17T13:23:53.911Z",
+  "updated": "2026-12-17T19:06:13.046Z",
+  "checkedAt": "2026-12-17T19:06:13.046Z",
   "source": "ISRAMAR — Hadera buoy",
   "sourceUrl": "https://isramar.ocean.org.il/isramar2009/station/HaderaRDI.aspx",
   "station": {
@@ -9,9 +9,9 @@
     "lon": 34.88
   },
   "measured": {
-    "waveHeight": 1.38,
-    "wavePeriod": 5.7,
-    "waveMax": 1.7526,
-    "measuredAt": "2026-12-17T12:00:00Z"
+    "waveHeight": 1.87,
+    "wavePeriod": 6.5,
+    "waveMax": 2.3749000000000002,
+    "measuredAt": "2026-12-17T18:00:00Z"
   }
 }
