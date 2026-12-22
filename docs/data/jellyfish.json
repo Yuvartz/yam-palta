@@ -1,9 +1,24 @@
 {
-  "updated": "2026-12-22T12:18:24.881Z",
-  "checkedAt": "2026-12-22T12:18:24.881Z",
+  "updated": "2026-12-22T19:44:53.804Z",
+  "checkedAt": "2026-12-22T19:44:53.804Z",
   "source": "https://www.meduzot.co.il/list",
   "count": 80,
   "reports": [
+    {
+      "id": "26133",
+      "location": "שבי ציון",
+      "lat": null,
+      "lon": null,
+      "date": "2026-12-22T07:48+02:00",
+      "dateText": "22.12.2026",
+      "time": "07:48",
+      "activity": "שחיה",
+      "distance": "0-200",
+      "quantity": "1-5",
+      "species": "חוטית נודדת",
+      "diameter": "31-60",
+      "url": "https://www.meduzot.co.il/observation/26133"
+    },
     {
       "id": "26132",
       "location": "הרצליה",
@@ -1188,21 +1203,6 @@
       "species": null,
       "diameter": null,
       "url": "https://www.meduzot.co.il/observation/26050"
-    },
-    {
-      "id": "26048",
-      "location": "בת ים וראשון לציון",
-      "lat": 32.015,
-      "lon": 34.743,
-      "date": "2026-11-12T10:00+02:00",
-      "dateText": "12.11.2026",
-      "time": "10:00",
-      "activity": "שחיה",
-      "distance": "0-200",
-      "quantity": null,
-      "species": null,
-      "diameter": null,
-      "url": "https://www.meduzot.co.il/observation/26048"
     }
   ]
 }
