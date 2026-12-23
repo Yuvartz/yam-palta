@@ -1,9 +1,24 @@
 {
-  "updated": "2026-12-22T19:44:53.804Z",
-  "checkedAt": "2026-12-22T19:44:53.804Z",
+  "updated": "2026-12-23T06:44:49.022Z",
+  "checkedAt": "2026-12-23T06:44:49.022Z",
   "source": "https://www.meduzot.co.il/list",
   "count": 80,
   "reports": [
+    {
+      "id": "26134",
+      "location": "פלמחים",
+      "lat": 31.93,
+      "lon": 34.697,
+      "date": "2026-12-23T06:00+02:00",
+      "dateText": "23.12.2026",
+      "time": "06:00",
+      "activity": "צלילה חופשית שנירקול",
+      "distance": "0-200",
+      "quantity": "50",
+      "species": "חוטית נודדת",
+      "diameter": "60+",
+      "url": "https://www.meduzot.co.il/observation/26134"
+    },
     {
       "id": "26133",
       "location": "שבי ציון",
@@ -1188,21 +1203,6 @@
       "species": "מסרקנית זהרורית",
       "diameter": "1-5",
       "url": "https://www.meduzot.co.il/observation/26051"
-    },
-    {
-      "id": "26050",
-      "location": "בת ים וראשון לציון",
-      "lat": 32.015,
-      "lon": 34.743,
-      "date": "2026-11-13T10:00+02:00",
-      "dateText": "13.11.2026",
-      "time": "10:00",
-      "activity": "שחיה",
-      "distance": "0-200",
-      "quantity": null,
-      "species": null,
-      "diameter": null,
-      "url": "https://www.meduzot.co.il/observation/26050"
     }
   ]
 }
