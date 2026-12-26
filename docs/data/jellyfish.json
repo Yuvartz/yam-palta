@@ -1,9 +1,24 @@
 {
-  "updated": "2026-12-25T20:59:37.967Z",
-  "checkedAt": "2026-12-25T20:59:37.967Z",
+  "updated": "2026-12-26T06:56:52.049Z",
+  "checkedAt": "2026-12-26T06:56:52.049Z",
   "source": "https://www.meduzot.co.il/list",
   "count": 80,
   "reports": [
+    {
+      "id": "26152",
+      "location": "בת גלים",
+      "lat": 32.827,
+      "lon": 34.987,
+      "date": "2026-12-25T11:00+02:00",
+      "dateText": "25.12.2026",
+      "time": "11:00",
+      "activity": "צלילת מכלים",
+      "distance": "0-200",
+      "quantity": "1-5",
+      "species": "מסרקנית זהרורית",
+      "diameter": "1-5",
+      "url": "https://www.meduzot.co.il/observation/26152"
+    },
     {
       "id": "26151",
       "location": "אשדוד",
@@ -1188,21 +1203,6 @@
       "species": "מסרקנית זהרורית",
       "diameter": "1-5",
       "url": "https://www.meduzot.co.il/observation/26070"
-    },
-    {
-      "id": "26069",
-      "location": "נווה ים, הבונים ודור-נחשולים",
-      "lat": null,
-      "lon": null,
-      "date": "2026-11-20T07:30+02:00",
-      "dateText": "20.11.2026",
-      "time": "07:30",
-      "activity": "שחיה",
-      "distance": "0-200",
-      "quantity": null,
-      "species": null,
-      "diameter": null,
-      "url": "https://www.meduzot.co.il/observation/26069"
     }
   ]
 }
