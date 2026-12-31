@@ -1,9 +1,39 @@
 {
-  "updated": "2026-12-27T16:44:10.271Z",
-  "checkedAt": "2026-12-27T16:44:10.271Z",
+  "updated": "2026-12-31T08:46:22.034Z",
+  "checkedAt": "2026-12-31T08:46:22.034Z",
   "source": "https://www.meduzot.co.il/list",
   "count": 80,
   "reports": [
+    {
+      "id": "26168",
+      "location": "אכזיב",
+      "lat": null,
+      "lon": null,
+      "date": "2026-12-30T20:01+02:00",
+      "dateText": "30.12.2026",
+      "time": "20:01",
+      "activity": "צלילת מכלים",
+      "distance": "200- 1 ק\"מ",
+      "quantity": "50",
+      "species": "חוטית נודדת",
+      "diameter": "31-60",
+      "url": "https://www.meduzot.co.il/observation/26168"
+    },
+    {
+      "id": "26167",
+      "location": "אכזיב",
+      "lat": null,
+      "lon": null,
+      "date": "2026-12-30T20:00+02:00",
+      "dateText": "30.12.2026",
+      "time": "20:00",
+      "activity": "צלילת מכלים",
+      "distance": "0-200",
+      "quantity": "50",
+      "species": "חוטית נודדת",
+      "diameter": "31-60",
+      "url": "https://www.meduzot.co.il/observation/26167"
+    },
     {
       "id": "26166",
       "location": "תל אביב צפון - חוף הצוק ותל ברוך",
@@ -1173,36 +1203,6 @@
       "species": "אין מדוזות",
       "diameter": null,
       "url": "https://www.meduzot.co.il/observation/26086"
-    },
-    {
-      "id": "26085",
-      "location": "בת ים וראשון לציון",
-      "lat": 32.015,
-      "lon": 34.743,
-      "date": "2026-11-24T15:29+02:00",
-      "dateText": "24.11.2026",
-      "time": "15:29",
-      "activity": "שחיה",
-      "distance": "0-200",
-      "quantity": null,
-      "species": null,
-      "diameter": null,
-      "url": "https://www.meduzot.co.il/observation/26085"
-    },
-    {
-      "id": "26084",
-      "location": "אשדוד",
-      "lat": 31.79,
-      "lon": 34.63,
-      "date": "2026-11-18T08:15+02:00",
-      "dateText": "18.11.2026",
-      "time": "08:15",
-      "activity": "שחיה",
-      "distance": "0-200",
-      "quantity": "10",
-      "species": "מסרקנית זהרורית",
-      "diameter": "1-5",
-      "url": "https://www.meduzot.co.il/observation/26084"
     }
   ]
 }
